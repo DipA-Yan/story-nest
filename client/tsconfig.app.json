@@ -28,9 +28,6 @@
     }
   },
   "include": [
-    "src",
-    "dump/CommentSection.tsx",
-    "dump/DraftPosts.tsx",
-    "dump/postCard.tsx"
-, "../zdump/AutoTextArea.tsx"  ]
+    "src"
+  ]
 }

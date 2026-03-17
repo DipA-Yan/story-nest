@@ -4,7 +4,7 @@ export function ErrorBoundary() {
   const error = useRouteError() as Error;
 
   const is404 = isRouteErrorResponse(error) && error.status === 404;
-  const isDev = process.env.NODE_ENV === "development";
+  const isDev = import.meta.env.DEV;
   return (
     <div className="absolute left-0 top-0 flex min-h-screen w-full flex-col justify-center p-4">
       {is404 ? (
